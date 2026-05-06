@@ -3,7 +3,7 @@ Code accompanying the manuscript:
 
 ## Overview
 
-This repository provides analysis code for examining how trial wise variables modulate functional connectivity from a behavioral model. The core methodological contribution is a **beta-series psychophysiological interaction (beta-PPI)** framework that quantifies **trial-by-trial modulation of functional connectivity** by model-derived variables.
+This repository provides analysis code for examining how trial wise variables modulate functional connectivity from a behavioral model. The main analysis implements a **beta-series psychophysiological interaction (beta-PPI)** framework that quantifies **trial-by-trial modulation of functional connectivity** by model-derived variables.
 
 The repository includes:
 
